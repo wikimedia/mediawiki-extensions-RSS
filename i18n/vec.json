@@ -1,0 +1,19 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"rss-desc": "Mostra feed RSS su pàjine MediaWiki in formati standard o definìi da l’utensa tramite pàjine de modeło",
+	"rss-tracking-category": "Pàjine che dopara l’estension RSS",
+	"rss-tracking-category-desc": "Ła pàjina ła ga un feed RSS.",
+	"rss-error": "Inposìbiłe cargar el feed RSS da $1: $2",
+	"rss-empty": "Inposìbiłe cargar el feed RSS da $1!",
+	"rss-fetch-nourl": "Recupero ciamà sensa URL!",
+	"rss-invalid-url": "URL mìa vàłido: $1",
+	"rss-parse-error": "Eror inte l’anàłezi de l’XML par RSS",
+	"rss-ns-permission": "RSS no’l xe consentìo in sto namespace.",
+	"rss-url-is-not-allowed": "«$1» no’l xe inte l’elenco dei feed consentìi. {{PLURAL:$3|$2 el xe l’ùnego feed consentìo|I feed consentìi i xe sti qua: $2}}.",
+	"rss-empty-allow-list": "«$1» no’l xe inte l’elenco dei feed consentìi. No ghe xe URL de feed consentìi inte l’elenco.",
+	"rss-deprecated-wgrssallowedfeeds-found": "Xe stà riłevà ła variàbiłe deprecà <var>$wgRSSAllowedFeeds</var>. Da ła version 2.0 de RSS, sta variàbiłe ła ga da èsar sostituìa da <var>$wgRSSUrlWhitelist</var>, cofà descrito inte ła pàjina del manuałe [https://www.mediawiki.org/wiki/Special:MyLanguage/Extension:RSS Extension:RSS]."
+}

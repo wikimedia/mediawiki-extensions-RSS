@@ -4,5 +4,16 @@
 			"Tauqeerkhansurani"
 		]
 	},
-	"rss-tracking-category-desc": "ورقے وچ RSS فیڈ ہے۔"
+	"rss-desc": "MediaWiki صفحیاں تے معیاری یا ورتکار متعین کردہ فارمیٹاں وچ ٹیمپلیٹ صفحے ورت کے RSS فیڈاں ݙکھاوے ہے",
+	"rss-tracking-category": "صفحے جیہڑے RSS توسیع ورتیندے ہن",
+	"rss-tracking-category-desc": "ورقے وچ RSS فیڈ ہے۔",
+	"rss-error": "$1 توں RSS فیڈ لوڈ نئیں تھی سڳی: $2",
+	"rss-empty": "$1 توں RSS فیڈ لوڈ نئیں تھی سڳی!",
+	"rss-fetch-nourl": "URL دے بغیر گھنݨ سݙیا ڳیا!",
+	"rss-invalid-url": "ہک درست URL کائنی: $1",
+	"rss-parse-error": "RSS کیتے XML تجزیہ کرݨ وچ خرابی",
+	"rss-ns-permission": "ایں ناں تھاں وچ RSS دی اجازت کائنی۔",
+	"rss-url-is-not-allowed": "\"$1\" اجازت یافتہ فیڈاں دی فہرست وچ کائنی۔ {{PLURAL:$3|$2 واحد اجازت یافتہ فیڈ ہے|اجازت یافتہ فیڈاں ہیٹھ ہن: $2}}۔",
+	"rss-empty-allow-list": "\"$1\" اجازت یافتہ فیڈاں دی فہرست وچ کائنی۔ فہرست وچ کوئی اجازت یافتہ فیڈ URL کائنی۔",
+	"rss-deprecated-wgrssallowedfeeds-found": "متروک متغیر <var>$wgRSSAllowedFeeds</var> لبھا ہے۔ RSS ورژن 2.0 توں ایں متغیر کوں <var>$wgRSSUrlWhitelist</var> نال بدلݨا ہے، جیویں دستی صفحے [https://www.mediawiki.org/wiki/Special:MyLanguage/Extension:RSS] وچ بیان کیتا ڳیا ہے۔"
 }
